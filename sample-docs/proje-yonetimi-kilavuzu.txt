@@ -1,0 +1,116 @@
+# ABC Teknoloji - Proje Yönetimi Kılavuzu
+
+## 1. Proje Yaşam Döngüsü
+
+### 1.1 Proje Aşamaları
+
+ABC Teknoloji'de tüm projeler beş temel aşamadan geçer:
+
+1. **Başlangıç (Initiation)**
+   - Proje fikrinin değerlendirilmesi
+   - Fizibilite analizi
+   - Proje şartnamesi hazırlanması
+   - Sponsor onayı
+
+2. **Planlama (Planning)**
+   - Detaylı iş kırılım yapısı (WBS)
+   - Kaynak planlaması
+   - Risk analizi
+   - Zaman çizelgesi oluşturma
+   - Bütçe belirleme
+
+3. **Yürütme (Execution)**
+   - Sprint planlaması
+   - Günlük stand-up toplantıları
+   - Kod geliştirme ve review
+   - Entegrasyon testleri
+
+4. **İzleme ve Kontrol (Monitoring)**
+   - İlerleme raporlaması
+   - KPI takibi
+   - Risk yönetimi
+   - Değişiklik kontrolü
+
+5. **Kapanış (Closure)**
+   - Son kullanıcı testleri
+   - Dokümantasyon tamamlama
+   - Bilgi transferi
+   - Retrospektif toplantısı
+
+## 2. Agile/Scrum Metodolojisi
+
+### 2.1 Sprint Yapısı
+- Sprint süresi: 2 hafta
+- Sprint planlama: Her sprintin ilk günü (4 saat)
+- Daily stand-up: Her gün 09:30 (15 dakika)
+- Sprint review: Her sprintin son günü (2 saat)
+- Retrospektif: Sprint review sonrası (1 saat)
+
+### 2.2 Roller
+- **Product Owner (PO)**: İş gereksinimlerini tanımlar
+- **Scrum Master (SM)**: Süreci yönetir, engelleri kaldırır
+- **Development Team**: Geliştirme işlerini yapar
+
+### 2.3 Araçlar
+- Proje yönetimi: Jira
+- Dokümantasyon: Confluence
+- İletişim: Microsoft Teams
+- Kod repository: GitLab
+
+## 3. Dokümantasyon Standartları
+
+### 3.1 Zorunlu Dokümanlar
+Her proje için aşağıdaki dokümanlar hazırlanmalıdır:
+
+| Doküman | Sorumlu | Aşama |
+|---------|---------|-------|
+| Proje Şartnamesi | Product Owner | Başlangıç |
+| Teknik Tasarım | Tech Lead | Planlama |
+| API Dokümantasyonu | Developer | Yürütme |
+| Test Senaryoları | QA Engineer | Yürütme |
+| Kullanım Kılavuzu | Technical Writer | Kapanış |
+
+### 3.2 Kod Dokümantasyonu
+- Her public metod için XML/JSDoc açıklaması zorunludur
+- README.md dosyası güncel tutulmalıdır
+- Karmaşık algoritmalar için satır içi açıklama yapılmalıdır
+
+## 4. Kod Kalite Standartları
+
+### 4.1 Code Review Süreci
+1. Her değişiklik için Pull Request (PR) açılmalıdır
+2. Minimum 2 onay gereklidir
+3. CI/CD pipeline'ı başarılı olmalıdır
+4. Code coverage %80'in altına düşmemelidir
+
+### 4.2 Branching Stratejisi
+- main: Production kodu
+- develop: Geliştirme branch'i
+- feature/*: Yeni özellikler
+- bugfix/*: Hata düzeltmeleri
+- hotfix/*: Acil düzeltmeler
+
+## 5. Deployment Süreci
+
+### 5.1 Ortamlar
+- Development: Geliştirici testleri
+- Staging: QA testleri
+- UAT: Kullanıcı kabul testleri
+- Production: Canlı ortam
+
+### 5.2 Release Takvimi
+- Minor releases: Her 2 haftada bir (Perşembe 14:00)
+- Major releases: Çeyreklik
+- Hotfix: Gerektiğinde (PM onayı ile)
+
+## 6. İletişim ve Eskalasyon
+
+### 6.1 Sorun Eskalasyonu
+1. Seviye: Development Team → Scrum Master
+2. Seviye: Scrum Master → Product Owner
+3. Seviye: Product Owner → Proje Sponsoru
+
+### 6.2 Toplantı Protokolü
+- Tüm toplantılar önceden takvime eklenir
+- Ajanda 24 saat önceden paylaşılır
+- Toplantı notları 24 saat içinde paylaşılır

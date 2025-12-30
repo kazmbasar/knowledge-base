@@ -1,0 +1,77 @@
+# ABC Teknoloji A.Ş. - Şirket Politikaları ve Prosedürleri
+
+## 1. Genel Bilgiler
+
+ABC Teknoloji A.Ş., 2015 yılında İstanbul'da kurulmuş olup, yazılım geliştirme ve dijital dönüşüm alanlarında hizmet vermektedir. Şirketimiz 150'den fazla çalışanı ile Türkiye'nin önde gelen teknoloji şirketleri arasında yer almaktadır.
+
+### 1.1 Misyonumuz
+Müşterilerimize en yenilikçi teknoloji çözümlerini sunarak, dijital dönüşüm yolculuklarında güvenilir bir partner olmak.
+
+### 1.2 Vizyonumuz
+2030 yılına kadar Avrupa'nın en büyük 50 teknoloji şirketi arasına girmek.
+
+## 2. Çalışma Saatleri ve İzin Politikası
+
+### 2.1 Çalışma Saatleri
+- Haftalık çalışma süresi: 45 saat
+- Standart mesai: 09:00 - 18:00
+- Öğle arası: 12:30 - 13:30
+- Esnek çalışma saatleri uygulaması mevcuttur (08:00-10:00 arası giriş)
+
+### 2.2 Yıllık İzin Hakları
+- 1-5 yıl kıdem: 14 gün
+- 5-10 yıl kıdem: 20 gün
+- 10+ yıl kıdem: 26 gün
+
+### 2.3 Mazeret İzinleri
+- Evlilik izni: 5 gün
+- Doğum izni (baba): 5 gün
+- Vefat izni (1. derece): 5 gün
+- Vefat izni (2. derece): 3 gün
+
+## 3. Uzaktan Çalışma Politikası
+
+### 3.1 Hibrit Çalışma Modeli
+Şirketimiz hibrit çalışma modelini benimsemiştir:
+- Haftada minimum 2 gün ofiste çalışma zorunluluğu
+- Haftada maksimum 3 gün uzaktan çalışma hakkı
+- Uzaktan çalışma günleri yönetici onayına tabidir
+
+### 3.2 Uzaktan Çalışma Kuralları
+1. Çalışma saatlerinde ulaşılabilir olunmalıdır
+2. Günlük stand-up toplantılarına katılım zorunludur
+3. VPN kullanımı mecburidir
+4. Şirket verileri kişisel cihazlarda saklanamaz
+
+## 4. Performans Değerlendirme
+
+### 4.1 Değerlendirme Dönemleri
+- Yıllık performans değerlendirmesi: Ocak ayı
+- Ara dönem geri bildirimi: Temmuz ayı
+
+### 4.2 Değerlendirme Kriterleri
+1. Teknik yetkinlik (%30)
+2. Proje teslim performansı (%25)
+3. Takım çalışması (%20)
+4. İletişim becerileri (%15)
+5. Yenilikçilik ve inisiyatif (%10)
+
+## 5. Yan Haklar ve Menfaatler
+
+### 5.1 Sağlık Sigortası
+Tüm çalışanlarımız ve birinci derece yakınları özel sağlık sigortası kapsamındadır.
+
+### 5.2 Yemek Kartı
+Günlük 150 TL yemek kartı yüklenmektedir.
+
+### 5.3 Ulaşım Desteği
+Aylık 1.500 TL ulaşım desteği sağlanmaktadır.
+
+### 5.4 Eğitim Bütçesi
+Her çalışana yıllık 10.000 TL eğitim bütçesi ayrılmaktadır.
+
+## 6. İletişim
+
+İnsan Kaynakları Departmanı: ik@abcteknoloji.com
+Telefon: 0212 XXX XX XX
+Dahili: 1001

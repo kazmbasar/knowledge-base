@@ -1,0 +1,130 @@
+# ABC Teknoloji - Ürün Kataloğu 2024
+
+## Yazılım Çözümleri
+
+### 1. ABC ERP Pro
+Kurumsal Kaynak Planlama Sistemi
+
+**Özellikler:**
+- Finans ve muhasebe modülü
+- İnsan kaynakları yönetimi
+- Stok ve depo yönetimi
+- Satın alma ve tedarik zinciri
+- Üretim planlama
+- CRM entegrasyonu
+
+**Fiyatlandırma:**
+- Starter (50 kullanıcıya kadar): 25.000 TL/ay
+- Business (200 kullanıcıya kadar): 75.000 TL/ay
+- Enterprise (Sınırsız): Özel fiyat
+
+**Teknik Gereksinimler:**
+- Minimum 16 GB RAM sunucu
+- 500 GB SSD depolama
+- PostgreSQL veya SQL Server veritabanı
+
+---
+
+### 2. ABC CRM 360
+Müşteri İlişkileri Yönetim Platformu
+
+**Özellikler:**
+- Müşteri 360° görünümü
+- Satış hunisi yönetimi
+- Kampanya yönetimi
+- Çağrı merkezi entegrasyonu
+- Raporlama ve analitik
+- Mobil uygulama
+
+**Fiyatlandırma:**
+- Basic: 500 TL/kullanıcı/ay
+- Professional: 1.000 TL/kullanıcı/ay
+- Ultimate: 1.500 TL/kullanıcı/ay
+
+**Entegrasyonlar:**
+- WhatsApp Business API
+- E-posta platformları (Gmail, Outlook)
+- Sosyal medya (Facebook, Instagram, LinkedIn)
+- Ödeme sistemleri (iyzico, PayTR)
+
+---
+
+### 3. ABC Analytics
+İş Zekası ve Veri Analiz Platformu
+
+**Özellikler:**
+- Gerçek zamanlı dashboard'lar
+- Sürükle-bırak rapor oluşturma
+- AI destekli tahminleme
+- Veri görselleştirme
+- Otomatik rapor gönderimi
+- Rol bazlı erişim kontrolü
+
+**Fiyatlandırma:**
+- 10 kullanıcı paketi: 15.000 TL/ay
+- 50 kullanıcı paketi: 50.000 TL/ay
+- Unlimited: 100.000 TL/ay
+
+---
+
+### 4. ABC Document Manager
+Kurumsal Doküman Yönetim Sistemi
+
+**Özellikler:**
+- Merkezi doküman deposu
+- Sürüm kontrolü
+- Dijital imza entegrasyonu
+- OCR ile metin tanıma
+- Akıllı arama
+- Workflow yönetimi
+- Yasal uyumluluk (KVKK, GDPR)
+
+**Fiyatlandırma:**
+- 100 GB depolama: 5.000 TL/ay
+- 500 GB depolama: 15.000 TL/ay
+- 2 TB depolama: 40.000 TL/ay
+
+---
+
+## Danışmanlık Hizmetleri
+
+### 5. Dijital Dönüşüm Danışmanlığı
+- Mevcut durum analizi
+- Dijital olgunluk değerlendirmesi
+- Yol haritası oluşturma
+- Teknoloji seçimi danışmanlığı
+- Değişim yönetimi
+
+**Fiyat:** 5.000 TL/gün
+
+### 6. Yazılım Geliştirme Hizmetleri
+- Özel yazılım geliştirme
+- Mevcut sistemlerin modernizasyonu
+- API geliştirme ve entegrasyon
+- Mobil uygulama geliştirme
+
+**Fiyat:** 
+- Junior Developer: 2.500 TL/gün
+- Senior Developer: 4.500 TL/gün
+- Tech Lead: 6.500 TL/gün
+
+### 7. Eğitim Hizmetleri
+- Ürün kullanım eğitimleri
+- Teknik eğitimler
+- Yönetici eğitimleri
+
+**Fiyat:** 3.000 TL/gün (maksimum 15 kişi)
+
+---
+
+## İletişim
+
+**Satış Ekibi:**
+- E-posta: satis@abcteknoloji.com
+- Telefon: 0212 XXX XX XX
+- WhatsApp: 0532 XXX XX XX
+
+**Teknik Destek:**
+- E-posta: destek@abcteknoloji.com
+- Destek Hattı: 0850 XXX XX XX (7/24)
+- Destek Portalı: destek.abcteknoloji.com

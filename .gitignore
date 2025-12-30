@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+build/
+bin/
+obj/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+appsettings.Local.json
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+knowledge_base.db
+
+# Uploaded files
+uploads/
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+coverage/
+*.lcov
+
+# Misc
+*.bak
+*.tmp
+*.temp
